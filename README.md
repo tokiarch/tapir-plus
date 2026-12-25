@@ -1,5 +1,7 @@
 # Tapir Plus
 
+[![Install for Windows](installer/button.svg)](https://github.com/tokiarch/tapir-plus/releases/latest/download/Install-Tapir-Plus.cmd)
+
 Lets Claude and other MCP clients work in Archicad: find elements, change many at once, edit tool settings, take pictures,
 run scripts and undo.
 
@@ -47,20 +49,29 @@ before ending the session.
 
 ## Install
 
-You need Windows, Archicad with the Tapir add-on, and [uv](https://docs.astral.sh/uv/). Download this repository
-(Code > Download ZIP), unpack it, and run this with the path of the unpacked folder:
+You need Windows, Archicad, and the
+[Tapir add-on](https://github.com/ENZYME-APD/tapir-archicad-automation/releases/latest) in Archicad.
 
-    uv tool install --python 3.13 "C:\path\to\tapir-plus"
+**With the installer:** click the button at the top of this page, close Claude completely, and open the downloaded file. It
+asks before it starts, installs [uv](https://docs.astral.sh/uv/) if you do not have it, installs Tapir Plus for your Windows
+account, and adds it to Claude Desktop after saving a copy of its settings. Your browser or Windows may warn about the file,
+because it is new and not signed. It is plain text, so you can [read it first](installer/Install-Tapir-Plus.cmd).
+
+**By hand,** with uv installed:
+
+    uv tool install --python 3.13 "tapir-plus @ https://github.com/tokiarch/tapir-plus/archive/refs/tags/v0.1.0.zip"
 
 Then add it to your MCP client, for example in `claude_desktop_config.json`:
 
 ```json
 {
   "mcpServers": {
-    "tapir-archicad": { "command": "tapir-plus" }
+    "tapir-plus": { "command": "tapir-plus" }
   }
 }
 ```
+
+If you already use `tapir-archicad-mcp`, remove its entry: Tapir Plus includes it.
 
 If the client does not find the command, give the full path that `uv tool dir --bin` shows. `tapir-plus` accepts the same
 options as `archicad-server`. Restart the client afterwards.
