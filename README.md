@@ -84,4 +84,4 @@ Close Archicad first, because the tests use its ports.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+Copyright (c) 2026 Md Toki Tazwar. MIT, see [LICENSE](LICENSE).

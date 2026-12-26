@@ -3,6 +3,7 @@ name = "tapir-plus"
 version = "0.1.0"
 description = "Search, bulk changes, tool settings, pictures, scripts and undo on top of the Tapir Archicad MCP server."
 readme = "README.md"
+authors = [{ name = "Md Toki Tazwar" }]
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.15"
