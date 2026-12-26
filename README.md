@@ -85,3 +85,5 @@ Close Archicad first, because the tests use its ports.
 ## Licence
 
 Copyright (c) 2026 Md Toki Tazwar. MIT, see [LICENSE](LICENSE).
+
+Built with the help of Claude, an AI model by Anthropic.
